@@ -26,6 +26,7 @@ Key facts:
 - [LockedIn AI alternative](https://renekin.com/lockedin-ai-alternative): Ghost vs LockedIn AI on subscription vs one-time credits, refunds, platforms and features.
 - [Interview Coder alternative](https://renekin.com/interview-coder-alternative): Ghost vs Interview Coder for coding interviews on free AI help, pricing and refunds.
 - [Parakeet AI alternative](https://renekin.com/parakeet-ai-alternative): Ghost vs ParakeetAI on per-question vs per-minute credits, cost per interview, free trial and refunds.
+- [Chiku AI alternative](https://renekin.com/chiku-ai-alternative): Ghost vs Chiku AI on per-question vs per-minute billing, rupee prices with GST, unlimited plans, free trial and refunds.
 - [AI interview assistant with no subscription](https://renekin.com/ai-interview-assistant-no-subscription): the 4 ways AI interview assistants charge (monthly, per hour, your own API key, pay-as-you-go credits) and what 3 or 10 interviews cost with each.
 - [Pricing](https://renekin.com/pricing): free and paid credit packs.
 - [FAQ](https://renekin.com/faq): short answers on pricing, credits, screen-share stealth, platforms, features and privacy.

@@ -121,6 +121,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.9,
     },
     {
+      url: `${SITE_URL}/chiku-ai-alternative`,
+      lastModified: new Date("2026-12-01T00:00:00Z"),
+      changeFrequency: "monthly",
+      priority: 0.9,
+    },
+    {
       url: `${SITE_URL}/ai-interview-assistant-no-subscription`,
       lastModified: new Date("2026-11-09T00:00:00Z"),
       changeFrequency: "monthly",
