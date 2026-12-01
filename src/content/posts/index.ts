@@ -43,6 +43,21 @@ import questionsToAskTheInterviewer from "./questions-to-ask-the-interviewer.md"
 import distributedLocksExplained from "./distributed-locks-explained.md";
 import promptEngineeringInterviewQuestions from "./prompt-engineering-interview-questions.md";
 import salaryExpectationsInterviewAnswer from "./salary-expectations-interview-answer.md";
+import capTheoremExplained from "./cap-theorem-explained.md";
+import transformerInterviewQuestions from "./transformer-interview-questions.md";
+import onlineInterviewTips from "./online-interview-tips.md";
+import rideHailingSystemDesign from "./ride-hailing-system-design.md";
+import mlopsInterviewQuestions from "./mlops-interview-questions.md";
+import howToExplainYourProjectInInterview from "./how-to-explain-your-project-in-interview.md";
+import loadBalancingAlgorithms from "./load-balancing-algorithms.md";
+import aiEngineerVsMlEngineerVsDataScientist from "./ai-engineer-vs-ml-engineer-vs-data-scientist.md";
+import followUpEmailAfterInterview from "./follow-up-email-after-interview.md";
+import bloomFilterExplained from "./bloom-filter-explained.md";
+import generativeAiProjectsForResume from "./generative-ai-projects-for-resume.md";
+import stuckInCodingInterview from "./stuck-in-coding-interview.md";
+import webCrawlerSystemDesign from "./web-crawler-system-design.md";
+import pythonInterviewQuestionsForAiMl from "./python-interview-questions-for-ai-ml.md";
+import hrInterviewQuestionsForFreshers from "./hr-interview-questions-for-freshers.md";
 
 // Posts in other languages (front matter `lang`), served at /<lang>/blog/<slug>.
 import esComoUsarIaParaPrepararEntrevista from "./es/como-usar-ia-para-preparar-entrevista.md";
@@ -102,6 +117,21 @@ export const markdownSources: string[] = [
   distributedLocksExplained,
   promptEngineeringInterviewQuestions,
   salaryExpectationsInterviewAnswer,
+  capTheoremExplained,
+  transformerInterviewQuestions,
+  onlineInterviewTips,
+  rideHailingSystemDesign,
+  mlopsInterviewQuestions,
+  howToExplainYourProjectInInterview,
+  loadBalancingAlgorithms,
+  aiEngineerVsMlEngineerVsDataScientist,
+  followUpEmailAfterInterview,
+  bloomFilterExplained,
+  generativeAiProjectsForResume,
+  stuckInCodingInterview,
+  webCrawlerSystemDesign,
+  pythonInterviewQuestionsForAiMl,
+  hrInterviewQuestionsForFreshers,
   esComoUsarIaParaPrepararEntrevista,
   esEntrevistaEnInglesPreguntasYRespuestas,
   frEntretienEnAnglaisQuandOnEstNul,
