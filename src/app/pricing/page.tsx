@@ -62,7 +62,7 @@ const PRICING_FAQS: Faq[] = [
   },
   {
     q: "How can I pay?",
-    a: "Prices are listed in US dollars. Customers in India pay in rupees through Razorpay (UPI, cards and net banking), and international customers pay by card through Stripe.",
+    a: "Prices are listed in US dollars. Customers in India pay in rupees through Razorpay (UPI, cards and net banking), and international customers pay through PayPal, with a PayPal account or a card.",
   },
   {
     q: "Can I get a refund?",

@@ -12,7 +12,7 @@ export default function TermsPage() {
       <div className="max-w-3xl mx-auto px-4 sm:px-6 py-16 sm:py-24">
         <div className="bg-white rounded-2xl p-5 sm:p-8 md:p-12 border border-gray-200 shadow-sm">
         <h1 className="text-4xl font-bold text-gray-900 mb-2">Terms of Service</h1>
-        <p className="text-gray-400 text-sm mb-10">Last updated: March 20, 2026</p>
+        <p className="text-gray-400 text-sm mb-10">Last updated: November 24, 2026</p>
 
         <div className="prose prose-gray max-w-none space-y-8 text-gray-600 text-sm leading-relaxed [&_h2]:text-gray-900 [&_strong]:text-gray-900 [&_a]:text-sky-600 [&_a]:underline">
           <section>
@@ -51,7 +51,7 @@ export default function TermsPage() {
               <li>Credits are non-transferable and non-refundable unless required by law</li>
               <li>Credits do not expire</li>
               <li>We reserve the right to change pricing at any time, but existing purchased credits will be honored</li>
-              <li>Payments are processed securely through Stripe or Razorpay</li>
+              <li>Payments are processed securely through PayPal or Razorpay</li>
             </ul>
           </section>
 

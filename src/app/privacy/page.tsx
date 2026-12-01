@@ -11,7 +11,7 @@ export default function PrivacyPage() {
     <div className="max-w-3xl mx-auto px-4 sm:px-6 py-16 sm:py-24">
       <div className="bg-white border border-gray-200 rounded-2xl p-5 sm:p-8 md:p-12 shadow-xl">
       <h1 className="text-4xl font-bold text-gray-900 mb-2">Privacy Policy</h1>
-      <p className="text-gray-500 text-sm mb-10">Last updated: November 4, 2026</p>
+      <p className="text-gray-500 text-sm mb-10">Last updated: November 24, 2026</p>
 
       <div className="prose prose-gray max-w-none space-y-8 text-gray-600 text-sm leading-relaxed [&_h2]:text-gray-900 [&_strong]:text-gray-900 [&_a]:text-sky-600 [&_a]:underline">
         <section>
@@ -48,7 +48,7 @@ export default function PrivacyPage() {
           </p>
 
           <h3 className="text-base font-medium text-gray-900 mb-2 mt-4">Payment Information</h3>
-          <p>Payments are processed by Stripe and Razorpay. We do not store your credit card details. We only store transaction records (amount, plan, status).</p>
+          <p>Payments are processed by PayPal and Razorpay. We do not store your credit card details. We only store transaction records (amount, plan, status).</p>
 
           <h3 className="text-base font-medium text-gray-900 mb-2 mt-4">Screenshots and Voice Data</h3>
           <p>
@@ -75,7 +75,7 @@ export default function PrivacyPage() {
           <ul className="list-disc list-inside space-y-1">
             <li><strong className="text-gray-900">Anthropic (Claude):</strong> AI processing for queries</li>
             <li><strong className="text-gray-900">Groq:</strong> Speech-to-text transcription</li>
-            <li><strong className="text-gray-900">Stripe:</strong> International payment processing</li>
+            <li><strong className="text-gray-900">PayPal:</strong> International payment processing</li>
             <li><strong className="text-gray-900">Razorpay:</strong> Payment processing</li>
             <li><strong className="text-gray-900">Google OAuth:</strong> Authentication</li>
             <li>

@@ -162,10 +162,10 @@ function BillingContent() {
               <div className="inline-flex rounded-xl border border-gray-200 bg-white p-1 gap-1">
                 {(
                   [
-                    ["paypal", "PayPal"],
-                    ["razorpay", "Razorpay"],
+                    ["paypal", "PayPal", "PayPal / debit card / credit card"],
+                    ["razorpay", "Razorpay", "UPI / debit card / credit card"],
                   ] as const
-                ).map(([id, label]) => (
+                ).map(([id, label, sub]) => (
                   <button
                     key={id}
                     onClick={() => setProvider(id)}
@@ -175,6 +175,7 @@ function BillingContent() {
                     }`}
                   >
                     <span className="block text-sm font-semibold">{label}</span>
+                    <span className={`block text-xs ${provider === id ? "text-sky-100" : "text-gray-400"}`}>{sub}</span>
                   </button>
                 ))}
               </div>

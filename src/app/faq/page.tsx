@@ -88,7 +88,7 @@ const groups: { id: string; title: string; items: Qa[] }[] = [
       },
       {
         q: "How can I pay?",
-        a: "International customers pay by card through Stripe. Customers in India pay in rupees through Razorpay, with UPI, cards or net banking.",
+        a: "International customers pay through PayPal, with a PayPal account or a card. Customers in India pay in rupees through Razorpay, with UPI, cards or net banking.",
       },
     ],
   },
