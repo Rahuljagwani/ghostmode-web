@@ -134,3 +134,5 @@ Prepare 6 to 8 real stories: a technical win, a failure, a conflict, a tight dea
 ## Turn your stories into STAR answers
 
 Write each of your 6 to 8 stories as rough notes, then structure them. Our free [STAR method answer generator](/tools/star-method-answer-generator) turns a rough story into a clear STAR answer in seconds. Then practise it out loud, along with your [tell me about yourself answer](/blog/tell-me-about-yourself-software-engineer).
+
+If English isn't your first language, you can also <a href="https://app.mocklyenglish.com" target="_blank" rel="noopener">practise your STAR answers out loud with a coach on Mockly English</a>.
