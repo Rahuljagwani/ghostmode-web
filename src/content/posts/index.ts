@@ -58,6 +58,26 @@ import stuckInCodingInterview from "./stuck-in-coding-interview.md";
 import webCrawlerSystemDesign from "./web-crawler-system-design.md";
 import pythonInterviewQuestionsForAiMl from "./python-interview-questions-for-ai-ml.md";
 import hrInterviewQuestionsForFreshers from "./hr-interview-questions-for-freshers.md";
+import bestAiInterviewAssistant2027 from "./best-ai-interview-assistant-2027.md";
+import mcpInterviewQuestions from "./mcp-interview-questions.md";
+import companiesThatAllowAiInInterviews from "./companies-that-allow-ai-in-interviews.md";
+import contextEngineeringVsPromptEngineering from "./context-engineering-vs-prompt-engineering.md";
+import finalRoundAiVsParakeetAi from "./final-round-ai-vs-parakeet-ai.md";
+import claudeCodeInterviewQuestions from "./claude-code-interview-questions.md";
+import bestAiMockInterviewTools2027 from "./best-ai-mock-interview-tools-2027.md";
+import softwareEngineerJobMarket2027 from "./software-engineer-job-market-2027.md";
+import isFinalRoundAiWorthIt from "./is-final-round-ai-worth-it.md";
+import aiEngineerRoadmap2027 from "./ai-engineer-roadmap-2027.md";
+import interviewCoderVsCluely from "./interview-coder-vs-cluely.md";
+import bestFreeAtsResumeChecker2027 from "./best-free-ats-resume-checker-2027.md";
+import canInterviewersTellIfYouUseAi from "./can-interviewers-tell-if-you-use-ai.md";
+import aiCodingInterview2027 from "./ai-coding-interview-2027.md";
+import softwareEngineerNewGrad2027 from "./software-engineer-new-grad-2027.md";
+import techInterviewPrepPlan2027 from "./tech-interview-prep-plan-2027.md";
+import systemDesignInterviewQuestions2027 from "./system-design-interview-questions-2027.md";
+import aiSkillsSoftwareEngineers2027 from "./ai-skills-software-engineers-2027.md";
+import usingWorkLaptopForInterview from "./using-work-laptop-for-interview.md";
+import howToPrepareForInterviewIn3Days from "./how-to-prepare-for-interview-in-3-days.md";
 
 // Posts in other languages (front matter `lang`), served at /<lang>/blog/<slug>.
 import esComoUsarIaParaPrepararEntrevista from "./es/como-usar-ia-para-preparar-entrevista.md";
@@ -132,6 +152,26 @@ export const markdownSources: string[] = [
   webCrawlerSystemDesign,
   pythonInterviewQuestionsForAiMl,
   hrInterviewQuestionsForFreshers,
+  bestAiInterviewAssistant2027,
+  mcpInterviewQuestions,
+  companiesThatAllowAiInInterviews,
+  contextEngineeringVsPromptEngineering,
+  finalRoundAiVsParakeetAi,
+  claudeCodeInterviewQuestions,
+  bestAiMockInterviewTools2027,
+  softwareEngineerJobMarket2027,
+  isFinalRoundAiWorthIt,
+  aiEngineerRoadmap2027,
+  interviewCoderVsCluely,
+  bestFreeAtsResumeChecker2027,
+  canInterviewersTellIfYouUseAi,
+  aiCodingInterview2027,
+  softwareEngineerNewGrad2027,
+  techInterviewPrepPlan2027,
+  systemDesignInterviewQuestions2027,
+  aiSkillsSoftwareEngineers2027,
+  usingWorkLaptopForInterview,
+  howToPrepareForInterviewIn3Days,
   esComoUsarIaParaPrepararEntrevista,
   esEntrevistaEnInglesPreguntasYRespuestas,
   frEntretienEnAnglaisQuandOnEstNul,
